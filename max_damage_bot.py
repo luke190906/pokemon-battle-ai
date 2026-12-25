@@ -35,4 +35,5 @@ async def main():
     print(f"Max-damage bot won {smart_bot.n_won_battles} out of 100 vs random")
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())
