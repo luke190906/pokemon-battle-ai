@@ -52,7 +52,7 @@ class HeuristicPlayer(Player):
 
 
 async def main():
-    n = 100
+    n = 500
     heuristic = HeuristicPlayer(battle_format="gen9randombattle", max_concurrent_battles=10)
     max_damage = MaxDamagePlayer(battle_format="gen9randombattle", max_concurrent_battles=10)
     random_bot = RandomPlayer(battle_format="gen9randombattle", max_concurrent_battles=10)
