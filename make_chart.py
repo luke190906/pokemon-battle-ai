@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 
 import matplotlib.pyplot as plt
 
@@ -23,7 +23,8 @@ bars = ax.barh(names, values, color=colors, height=0.6)
 # Value label at the end of each bar
 for bar, value in zip(bars, values):
     ax.text(value + 1, bar.get_y() + bar.get_height() / 2, f"{value:.1f}%",
-            va="center", fontsize=9, color=TEXT)
+            va="center", fontsize=9, color=TEXT,
+            bbox=dict(facecolor="white", edgecolor="none", pad=1))   # keeps labels readable over the 50% line
 
 # 50% reference line = wins as often as it loses
 ax.axvline(50, color=TEXT_SECONDARY, linestyle="--", linewidth=1)
