@@ -11,6 +11,7 @@ from poke_env.player import RandomPlayer
 
 import rl_bot
 import rl_bot_v3
+import rl_bot_v5
 from max_damage_bot import MaxDamagePlayer
 from heuristic_bot import HeuristicPlayer
 
@@ -33,7 +34,7 @@ def make_players():
         "Heuristic": HeuristicPlayer(**settings("Heuristic-bot")),
     }
     # Each RL model must use the same "vision" (embed_battle) it was trained with
-    for version, module in [("v1", rl_bot), ("v2", rl_bot), ("v3", rl_bot_v3), ("v4", rl_bot_v3)]:
+    for version, module in [("v1", rl_bot), ("v2", rl_bot), ("v3", rl_bot_v3), ("v4", rl_bot_v3), ("v5", rl_bot_v5)]:
         model = PPO.load(
             f"models/ppo_{version}",
             device="cpu",

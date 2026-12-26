@@ -2,6 +2,8 @@
 
 AI agents that battle on **Pokémon Showdown**, from hand-written rules to **reinforcement learning (PPO)**, compared in a **10,500-battle round-robin tournament**.
 
+![Me battling my heuristic bot on a local Showdown server (it won)](results/demo.gif)
+
 ---
 
 ## 🏆 Results
