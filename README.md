@@ -8,6 +8,9 @@ AI agents that battle on **Pokémon Showdown**, from hand-written rules to **rei
 
 Every bot played every other bot **500 times** (`gen9randombattle`, random teams).
 
+
+![Round-robin tournament results](results/benchmark_chart.png)
+
 | Rank | Bot | Type | Avg. win rate |
 |---|---|---|---|
 | 🥇 | **Heuristic** | Hand-written rules | **74.0%** |
